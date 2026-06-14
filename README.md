@@ -16,8 +16,7 @@ credit-card-ml-deployment/
 │   └── model_v1.pkl        # Сохраненная модель
 ├── tests/
 │   └── test_api.py         # Тесты API
-├── docker/
-│   └── Dockerfile          # Конфигурация Docker
+├── Dockerfile              # Конфигурация Docker
 ├── requirements.txt        # Зависимости Python
 ├── docker-compose.yml      # Опционально: для оркестрации
 ├── ab_test_plan.md         # Документация по A/B-тесту
